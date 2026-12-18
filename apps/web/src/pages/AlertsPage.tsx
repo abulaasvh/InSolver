@@ -107,3 +107,4 @@ export function AlertsPage() {
     </div>
   );
 }
+

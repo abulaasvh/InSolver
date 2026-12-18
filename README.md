@@ -200,3 +200,4 @@ The web application will be accessible on port `5173` (or `80`) and the API on p
 
 ## 📄 License
 Synthetic demonstration dataset created for Smart India Hackathon (SIH 2026).
+
